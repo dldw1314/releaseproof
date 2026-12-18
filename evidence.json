@@ -1,0 +1,242 @@
+{
+  "sha256": "f25d79d38019fe2df973422d951d238aa57781e4c78f7ba5f85d7dd946290244",
+  "transactions": [
+    {
+      "method": "deploy",
+      "hash": "0x5c66b8e96702a2d8a88e6ef78f3376c9d2565a75c4a9b8cdda5ef798dc52d834",
+      "args": [],
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "register_release",
+      "hash": "0x91f39157cb902fc5e05a2516f728ebda90504c8068b20a87b4f687c0cd24371c",
+      "args": [
+        "sample",
+        "dldw1314/releaseproof-fixtures",
+        "v1.0.0",
+        1801353600,
+        [
+          "sample.txt"
+        ],
+        "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+        true
+      ],
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN"
+    },
+    {
+      "method": "verify_release",
+      "hash": "0x1d600da306d8de2947b0f4ca8d279e81a4ef0b57fc68a18b2123e91613a72131",
+      "args": [
+        "0x04a9044fa41735e7ccff081b8959952a4f9598b6:sample"
+      ],
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "report": {
+        "changes": [],
+        "checks": {
+          "asset:sample.txt": true,
+          "commit": true,
+          "notes": true,
+          "on_time": true,
+          "stable": true
+        },
+        "evidence": {
+          "assets": {
+            "sample.txt": {
+              "digest": "sha256:b6a98d9ce9a2d9149288fa3df42d377c3e42737afdcdaf714e33c0a100b51060",
+              "id": 900136080,
+              "size": 6
+            }
+          },
+          "commit": "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+          "has_notes": true,
+          "notes": "633b33fafa2111a8d985e2ba1e6d94d692ee0b9877f3b86e21ff978d6814c862",
+          "prerelease": false,
+          "published": 1797582765,
+          "release_id": 487595744
+        },
+        "index": 1,
+        "observed_at": 1797583098,
+        "policy": {
+          "deadline": 1801353600,
+          "notes": true,
+          "repo": "dldw1314/releaseproof-fixtures",
+          "required": [
+            "sample.txt"
+          ],
+          "sha": "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+          "tag": "v1.0.0"
+        },
+        "policy_result": "VERIFIED",
+        "since_previous": [],
+        "status": "VERIFIED"
+      }
+    },
+    {
+      "method": "recheck_release",
+      "hash": "0x4deda8082aa12f6ea4943733163d470cc9e41e145f36de89a63f22aee35eb909",
+      "args": [
+        "0x04a9044fa41735e7ccff081b8959952a4f9598b6:sample"
+      ],
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "report": {
+        "changes": [
+          "ASSET_REMOVED:sample.txt"
+        ],
+        "checks": {
+          "asset:sample.txt": false,
+          "commit": true,
+          "notes": true,
+          "on_time": true,
+          "stable": true
+        },
+        "evidence": {
+          "assets": {},
+          "commit": "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+          "has_notes": true,
+          "notes": "633b33fafa2111a8d985e2ba1e6d94d692ee0b9877f3b86e21ff978d6814c862",
+          "prerelease": false,
+          "published": 1797582765,
+          "release_id": 487595744
+        },
+        "index": 2,
+        "observed_at": 1797583171,
+        "policy": {
+          "deadline": 1801353600,
+          "notes": true,
+          "repo": "dldw1314/releaseproof-fixtures",
+          "required": [
+            "sample.txt"
+          ],
+          "sha": "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+          "tag": "v1.0.0"
+        },
+        "policy_result": "PARTIAL",
+        "since_previous": [
+          "ASSET_REMOVED:sample.txt"
+        ],
+        "status": "CHANGED"
+      }
+    },
+    {
+      "method": "recheck_release",
+      "hash": "0x20d19fb52e307423f13b4e6d4d9434bf2eabd4ec3e3a729e7765f47a35781003",
+      "args": [
+        "0x04a9044fa41735e7ccff081b8959952a4f9598b6:sample"
+      ],
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "report": {
+        "changes": [
+          "ASSET_REPLACED:sample.txt",
+          "ASSET_DIGEST_CHANGED:sample.txt"
+        ],
+        "checks": {
+          "asset:sample.txt": true,
+          "commit": true,
+          "notes": true,
+          "on_time": true,
+          "stable": true
+        },
+        "evidence": {
+          "assets": {
+            "sample.txt": {
+              "digest": "sha256:5da8f23decf397b13f4f55b6fb8a61936238bfe08ed9d901132974f1beccc45c",
+              "id": 900162897,
+              "size": 6
+            }
+          },
+          "commit": "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+          "has_notes": true,
+          "notes": "633b33fafa2111a8d985e2ba1e6d94d692ee0b9877f3b86e21ff978d6814c862",
+          "prerelease": false,
+          "published": 1797582765,
+          "release_id": 487595744
+        },
+        "index": 3,
+        "observed_at": 1797583229,
+        "policy": {
+          "deadline": 1801353600,
+          "notes": true,
+          "repo": "dldw1314/releaseproof-fixtures",
+          "required": [
+            "sample.txt"
+          ],
+          "sha": "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+          "tag": "v1.0.0"
+        },
+        "policy_result": "VERIFIED",
+        "since_previous": [
+          "ASSET_ADDED:sample.txt"
+        ],
+        "status": "CHANGED"
+      }
+    },
+    {
+      "method": "recheck_release",
+      "hash": "0x26b576f33e9e7d63aadfb03c8d20488b971c69f2c3957f6ae035166deefd5ff4",
+      "args": [
+        "0x04a9044fa41735e7ccff081b8959952a4f9598b6:sample"
+      ],
+      "state": "finalized",
+      "outcome": "accepted",
+      "execution": "FINISHED_WITH_RETURN",
+      "report": {
+        "changes": [
+          "TAG_MOVED",
+          "ASSET_REPLACED:sample.txt",
+          "ASSET_DIGEST_CHANGED:sample.txt"
+        ],
+        "checks": {
+          "asset:sample.txt": true,
+          "commit": false,
+          "notes": true,
+          "on_time": true,
+          "stable": true
+        },
+        "evidence": {
+          "assets": {
+            "sample.txt": {
+              "digest": "sha256:5da8f23decf397b13f4f55b6fb8a61936238bfe08ed9d901132974f1beccc45c",
+              "id": 900162897,
+              "size": 6
+            }
+          },
+          "commit": "bf526eb125f5f1c67eebfc753b3a1190ab84b98b",
+          "has_notes": true,
+          "notes": "633b33fafa2111a8d985e2ba1e6d94d692ee0b9877f3b86e21ff978d6814c862",
+          "prerelease": false,
+          "published": 1797582765,
+          "release_id": 487595744
+        },
+        "index": 4,
+        "observed_at": 1797583289,
+        "policy": {
+          "deadline": 1801353600,
+          "notes": true,
+          "repo": "dldw1314/releaseproof-fixtures",
+          "required": [
+            "sample.txt"
+          ],
+          "sha": "272b656bc9fd7a75b0b5b0db239091e2dd2cffbe",
+          "tag": "v1.0.0"
+        },
+        "policy_result": "FAILED",
+        "since_previous": [
+          "TAG_MOVED"
+        ],
+        "status": "CHANGED"
+      }
+    }
+  ],
+  "key": "0x04a9044fa41735e7ccff081b8959952a4f9598b6:sample",
+  "address": "0xe11607AC1514dCce936448a9D0fB1Da4358b7169"
+}
